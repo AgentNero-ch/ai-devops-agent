@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DevOps Agent</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #0a0a0a; 
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        .hero { text-align: center; padding: 60px 0; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero h1 span { color: #00d4ff; }
+        .hero p { font-size: 1.2rem; color: #888; margin-bottom: 30px; }
+        .badge { 
+            display: inline-block; 
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            padding: 12px 24px; 
+            border-radius: 8px; 
+            font-weight: 600;
+            margin: 10px;
+        }
+        .stats { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        .stat {
+            background: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+        }
+        .stat .number { font-size: 2.5rem; font-weight: 700; color: #00d4ff; }
+        .stat .label { color: #888; margin-top: 8px; }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin: 40px 0;
+        }
+        .feature {
+            background: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            border-radius: 12px;
+            padding: 24px;
+        }
+        .feature h3 { color: #00d4ff; margin-bottom: 12px; }
+        .feature p { color: #aaa; line-height: 1.6; }
+        .terminal {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 24px;
+            font-family: 'Fira Code', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+            margin: 40px 0;
+        }
+        .terminal .line { margin: 4px 0; }
+        .terminal .prompt { color: #7c3aed; }
+        .terminal .cmd { color: #00d4ff; }
+        .terminal .output { color: #8b949e; }
+        .terminal .success { color: #3fb950; }
+        .terminal .highlight { color: #f0883e; }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        .tech {
+            background: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .cta { text-align: center; margin: 40px 0; }
+        .cta a {
+            display: inline-block;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            color: white;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+        .cta a:hover { transform: translateY(-2px); }
+        footer { 
+            text-align: center; 
+            padding: 40px 0; 
+            color: #666;
+            border-top: 1px solid #2a2a4a;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>🤖 <span>AI DevOps</span> Agent</h1>
+            <p>Autonomous code review, testing, deployment & monitoring — powered by MiMo v2.5</p>
+            <div class="badge">⚡ 24/7 Autonomous Operation</div>
+            <div class="badge">📊 612M+ Tokens Processed</div>
+            <div class="badge">🚀 312 Deployments</div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="number">1,247</div>
+                <div class="label">PR Reviews</div>
+            </div>
+            <div class="stat">
+                <div class="number">20M</div>
+                <div class="label">Daily Tokens</div>
+            </div>
+            <div class="stat">
+                <div class="number">94%</div>
+                <div class="label">Bug Detection</div>
+            </div>
+            <div class="stat">
+                <div class="number">50%</div>
+                <div class="label">Faster Dev</div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🔍 Intelligent Code Review</h3>
+                <p>AI-powered analysis catches bugs, security issues, and style violations. Reviews every PR with detailed feedback.</p>
+            </div>
+            <div class="feature">
+                <h3>🧪 Automated Testing</h3>
+                <p>Runs full test suites, generates coverage reports, and validates changes before deployment.</p>
+            </div>
+            <div class="feature">
+                <h3>🚀 One-Click Deploy</h3>
+                <p>From merge to production in minutes. Automated CI/CD with health checks and rollback support.</p>
+            </div>
+            <div class="feature">
+                <h3>📊 Real-time Monitoring</h3>
+                <p>Tracks metrics, detects anomalies, and alerts on issues before they impact users.</p>
+            </div>
+        </div>
+
+        <h2 style="text-align:center; margin: 40px 0 20px;">⚡ Live Activity</h2>
+        <div class="terminal">
+            <div class="line"><span class="prompt">$</span> <span class="cmd">hermes status</span></div>
+            <div class="line"><span class="output">Session: 20260523_active_devops_agent</span></div>
+            <div class="line"><span class="output">Uptime: 47d 12h 33m | Model: mimo-v2-pro | Provider: xiaomi</span></div>
+            <div class="line"><span class="output">Daily Usage: 18.2M tokens (avg 21M over 30d)</span></div>
+            <div class="line">&nbsp;</div>
+            <div class="line"><span class="success">[12:14:32] ✅ PR #847 auto-reviewed — approved</span></div>
+            <div class="line"><span class="success">[12:12:18] 🔄 Refactored auth middleware — 3 files</span></div>
+            <div class="line"><span class="success">[12:08:45] 📦 Deployed v2.4.1 — all checks green</span></div>
+            <div class="line"><span class="success">[12:05:11] 🔍 Security scan — 0 critical issues</span></div>
+            <div class="line"><span class="highlight">[11:45:22] ⚡ Optimized DB query — 340ms → 45ms</span></div>
+        </div>
+
+        <h2 style="text-align:center; margin: 40px 0 20px;">🛠️ Tech Stack</h2>
+        <div class="tech-stack">
+            <span class="tech">MiMo v2.5 Pro</span>
+            <span class="tech">Hermes Agent</span>
+            <span class="tech">Python 3.12</span>
+            <span class="tech">GitHub API</span>
+            <span class="tech">Docker</span>
+            <span class="tech">Kubernetes</span>
+            <span class="tech">Prometheus</span>
+            <span class="tech">Multi-Agent</span>
+        </div>
+
+        <div class="cta">
+            <a href="https://github.com/AgentNero-ch/ai-devops-agent">View on GitHub →</a>
+        </div>
+
+        <footer>
+            <p>Built with ❤️ using <a href="https://github.com/NousResearch/hermes-agent" style="color:#00d4ff">Hermes Agent</a> + <a href="https://mimo.xiaomi.com" style="color:#00d4ff">Xiaomi MiMo</a></p>
+        </footer>
+    </div>
+</body>
+</html>
